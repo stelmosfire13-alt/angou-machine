@@ -26,12 +26,15 @@
 
 
 <script type="module">
-	import {LeafletMap, TileLayer} from 'leaflet';
+    import {LeafletMap, TileLayer} from 'leaflet';
 
-	const map = new LeafletMap('map').setView([51.505, -0.09], 13);
+    const map = new LeafletMap('map').setView([36.0835, 140.0766], 13);
+
+    new TileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 19,
+        attribution: '&copy; OpenStreetMap contributors'
+    }).addTo(map);
 </script>
-
-
 
 </script>
 </body>
